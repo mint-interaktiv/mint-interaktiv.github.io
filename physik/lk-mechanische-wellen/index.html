@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow, noarchive">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>mint-interaktiv · Anmeldung</title>
+<link rel="stylesheet" href="../../assets/fonts.css">
+<style>
+:root{--bg:#F7F8FA;--surface:#fff;--ink:#1B2230;--muted:#5B6475;--line:#D9DDE5;--accent:#6B3FA0;--bad:#c2332b;color-scheme:light}
+@media (prefers-color-scheme:dark){:root{--bg:#12151C;--surface:#1A1F29;--ink:#E6E9EF;--muted:#9BA3B4;--line:#2E3544;--accent:#B08BE0;--bad:#f07a70;color-scheme:dark}}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;display:grid;place-items:center;background:var(--bg);color:var(--ink);font:17px/1.5 'Atkinson Hyperlegible',system-ui,sans-serif;padding:16px}
+.box{width:100%;max-width:400px;background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:28px 24px}
+.k{font:600 12px 'JetBrains Mono',monospace;letter-spacing:.07em;text-transform:uppercase;color:var(--accent)}
+h1{font-family:Literata,Georgia,serif;font-size:28px;margin:.2em 0 .4em}
+p{color:var(--muted);margin:0 0 18px;font-size:15px}
+label{display:block;font-size:14px;color:var(--muted);margin-bottom:6px}
+input[type=password]{width:100%;font:inherit;padding:11px 12px;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:var(--ink)}
+input[type=password]:focus{outline:3px solid var(--accent);outline-offset:1px}
+.row{display:flex;align-items:center;gap:8px;margin:14px 0 18px;font-size:15px}
+.row input{width:20px;height:20px;accent-color:var(--accent)}
+button{width:100%;font:700 16px 'Atkinson Hyperlegible',sans-serif;padding:12px;border-radius:10px;border:0;background:var(--accent);color:#fff;cursor:pointer}
+@media (prefers-color-scheme:dark){button{color:#12151C}}
+.err{color:var(--bad);font-size:15px;min-height:1.5em;margin-top:12px}
+.back{display:block;margin-top:16px;font-size:14px;color:var(--muted)}
+</style>
+</head>
+<body>
+<form class="box" id="f" autocomplete="off">
+<div class="k">mint-interaktiv · LK Physik</div>
+<h1>Anmeldung</h1>
+<p>Dieser Bereich ist nur für Schülerinnen und Schüler des Kurses „LK Physik“. Das Passwort bekommst du von deiner Lehrkraft.</p>
+<label for="pw">Passwort</label>
+<input id="pw" type="password" autocomplete="current-password" required autofocus>
+<label class="row"><input id="keep" type="checkbox" checked> Auf diesem Gerät angemeldet bleiben</label>
+<button type="submit" id="go">Öffnen</button>
+<div class="err" id="err" role="alert"></div>
+<a class="back" href="../../">← alle Bereiche</a>
+</form>
+<script id="payload" type="application/json">{"a": "lk", "w": [{"s": "1aJBKqneG1a31LXSSJr9hg==", "i": 310000, "d": "YLTJmkr+tzT6zcycMdKHxkiSvscpbDh+GTZCxPzm+wuIEfEBwMm7TiruBBcbGscncSFhqekgpV4HHrgW"}, {"s": "xyHngesbHx+TdObBd5YxsQ==", "i": 310000, "d": "fKqhSwyyKayFS6PgDyp1rNDUZFAPCig4OImLSfu6bsupmD2bgsTey9y8xEJLTPfMWL2RD3GhmLHeddzy"}], "d": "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"}</script>
+<script>
+(function(){
+  const P=JSON.parse(document.getElementById('payload').textContent), SK='mi-key-'+P.a;
+  const u8=s=>Uint8Array.from(atob(s),c=>c.charCodeAt(0));
+  const b64=b=>btoa(String.fromCharCode(...new Uint8Array(b)));
+  async function open_(raw){
+    const k=await crypto.subtle.importKey('raw',raw,'AES-GCM',false,['decrypt']);
+    const d=u8(P.d);const pt=await crypto.subtle.decrypt({name:'AES-GCM',iv:d.slice(0,12)},k,d.slice(12));
+    const html=new TextDecoder().decode(pt);document.open();document.write(html);document.close();
+  }
+  async function stored(){
+    const r=sessionStorage.getItem(SK)||localStorage.getItem(SK);if(!r)return false;
+    try{await open_(u8(r));return true;}
+    catch(e){sessionStorage.removeItem(SK);localStorage.removeItem(SK);return false;}
+  }
+  async function unwrap(pw){
+    const base=await crypto.subtle.importKey('raw',new TextEncoder().encode(pw),'PBKDF2',false,['deriveKey']);
+    for(const w of P.w){
+      try{
+        const k=await crypto.subtle.deriveKey({name:'PBKDF2',salt:u8(w.s),iterations:w.i,hash:'SHA-256'},base,{name:'AES-GCM',length:256},false,['decrypt']);
+        const d=u8(w.d);return new Uint8Array(await crypto.subtle.decrypt({name:'AES-GCM',iv:d.slice(0,12)},k,d.slice(12)));
+      }catch(e){}
+    }
+    return null;
+  }
+  document.getElementById('f').addEventListener('submit',async e=>{
+    e.preventDefault();const err=document.getElementById('err'),go=document.getElementById('go');
+    if(!window.crypto||!crypto.subtle){err.textContent='Dieser Browser unterstützt die Entschlüsselung nicht.';return;}
+    go.disabled=true;go.textContent='Prüfe …';err.textContent='';
+    const pw=document.getElementById('pw').value.trim(),keep=document.getElementById('keep').checked;
+    try{
+      const raw=await unwrap(pw);
+      if(!raw){err.textContent='Das Passwort stimmt nicht.';go.disabled=false;go.textContent='Öffnen';return;}
+      const r64=b64(raw);await open_(raw);
+      sessionStorage.setItem(SK,r64);if(keep)localStorage.setItem(SK,r64);
+    }catch(x){err.textContent='Das Passwort stimmt nicht.';go.disabled=false;go.textContent='Öffnen';}
+  });
+  if(document.readyState==='complete')stored();else window.addEventListener('load',stored);
+})();
+</script>
+</body>
+</html>
